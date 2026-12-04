@@ -1,0 +1,23 @@
+name: Daily data
+on:
+  schedule:
+    - cron: "20 13 * * *"   # 8:20 AM Eastern (standard time); 9:20 AM during daylight time
+    - cron: "20 17 * * *"   # midday second pass picks up stat corrections
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 update.py --refresh-days 4
+      - run: |
+          git config user.name "stat-races-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data cache
+          git diff --cached --quiet || git commit -m "Data through $(python3 -c "import json;print(json.load(open('data/latest.json'))['through'])")"
+          git push
