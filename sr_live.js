@@ -9,7 +9,8 @@
     "https://cdn.jsdelivr.net/gh/natereiss04-lab/stat-races@main/data/latest.json"].filter(Boolean);
   var FACES = root.dataset.faces !== "off";
   var TC = {ATL:"#C8102E",BKN:"#000000",BOS:"#007A33",CHA:"#00788C",CHI:"#CE1141",CLE:"#860038",DAL:"#00538C",DEN:"#0E2240",DET:"#1D42BA",GSW:"#1D428A",HOU:"#CE1141",IND:"#002D62",LAC:"#C8102E",LAL:"#552583",MEM:"#5D76A9",MIA:"#98002E",MIL:"#00471B",MIN:"#0C2340",NOP:"#0C2340",NYK:"#006BB6",OKC:"#007AC1",ORL:"#0077C0",PHI:"#006BB6",PHX:"#1D1160",POR:"#E03A3E",SAC:"#5A2D81",SAS:"#000000",TOR:"#CE1141",UTA:"#002B5C",WAS:"#002B5C"};
-  var STATS = [["pts", "Points"], ["reb", "Rebounds"], ["ast", "Assists"], ["stl", "Steals"]];
+  var SHOW = (root.dataset.stats || "pts,reb,ast").split(",");
+  var STATS = [["pts", "Points"], ["reb", "Rebounds"], ["ast", "Assists"], ["stl", "Steals"]].filter(function (s) { return SHOW.indexOf(s[0]) >= 0; });
   var INK = "#1f2226", RED = "#c2392b", SOFT = "#5b6168", PAPER = "#f3f4ef", CARD = "#fbfbf8", GRID = "#dde1da";
   var DISP = '"Big Shoulders Display","Barlow Condensed","Arial Narrow",sans-serif', MONO = '"Space Mono","IBM Plex Mono",ui-monospace,monospace';
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
