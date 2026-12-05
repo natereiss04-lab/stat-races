@@ -1,7 +1,9 @@
 name: Daily data
 on:
   schedule:
-    - cron: "20 13 * * *"   # 8:20 AM Eastern (standard time); 9:20 AM during daylight time
+    # GitHub often starts scheduled runs late (hours late on Dec 4), so these are the fallback.
+    # The 9:00 AM Eastern run is started on time by a manual dispatch from Nate's Mac (see STAT_RACES_LIVE.md).
+    - cron: "40 13 * * *"   # 8:40 AM Eastern (standard time); 9:40 AM during daylight time
     - cron: "20 17 * * *"   # midday second pass picks up stat corrections
   workflow_dispatch:
 permissions:
