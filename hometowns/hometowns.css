@@ -1,0 +1,95 @@
+/* Sketch & Score: College Football Playoff hometowns map */
+.hm{--ink:#1f2226;--soft:#5b6168;--red:#c2392b;--card:#fbfbf8;--line:#c9cdc6;--paper:#f3f4ef;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);margin:0 0 8px}
+.hm *{box-sizing:border-box}
+.hm button{font-family:inherit;color:var(--ink);cursor:pointer}
+.hm-lab{font:500 12px/1.2 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:0 0 8px}
+.hm-try{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.hm-pre{font:600 15px/1.2 inherit;padding:10px 14px;min-height:42px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);text-align:left}
+.hm-pre:hover{background:#fff;border-color:var(--red);color:var(--red)}
+.hm-pre.on{background:var(--red);border-color:var(--red);color:#fff}
+.hm-teams{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.hm-chip{display:inline-flex;align-items:center;gap:7px;font:700 16px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:9px 11px;min-height:38px;border:1.5px solid var(--line);border-radius:8px;background:var(--card)}
+.hm-chip i{width:11px;height:11px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px rgba(31,34,38,.25)}
+.hm-chip:hover{border-color:var(--ink)}
+.hm-chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.hm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.hm-sel,.hm-q{font:600 15px/1.2 inherit;min-height:40px;padding:8px 10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--card);color:var(--ink);max-width:100%}
+.hm-q{flex:1;min-width:170px}
+.hm-shade{border-color:var(--ink)}
+.hm-reset{font:600 14px/1 inherit;min-height:40px;padding:8px 12px;border:0;background:transparent;text-decoration:underline;text-underline-offset:3px}
+.hm-main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+.hm-map{position:relative;border:1.5px solid var(--ink);border-radius:6px;background:var(--card);overflow:hidden}
+.hm-map svg{display:block;width:100%;height:auto;touch-action:pan-y;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hm-states path{fill:#eceee8;stroke:#8f9692;stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round;transition:fill .25s}
+.hm-states path:hover{fill:#e2e5dd}
+.hm-states path.sel{stroke:var(--ink);stroke-width:2.4;fill:#fff}
+.hm-states path.dim{fill:#f1f2ed;stroke:#c3c8c2}
+.hm-insets rect{fill:none;stroke:#b9beb8;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.hm-stlab text{font:600 10px "IBM Plex Mono",ui-monospace,Menlo,monospace;fill:#7c837f;pointer-events:none;opacity:0}
+.hm-map svg.shaded .hm-stlab text{opacity:1;fill:#3b4045}
+.hm-dots{stroke:#fbfbf8;pointer-events:none}
+.hm-dots circle.off{fill:#b5bab4!important;opacity:.38;stroke:none}
+.hm-map svg.shaded .hm-dots circle.on{opacity:.55}
+.hm-lines line{stroke-width:1;opacity:.22;vector-effect:non-scaling-stroke;pointer-events:none}
+.hm-campus{pointer-events:none}
+.hm-campus text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink);paint-order:stroke;stroke:#fbfbf8;stroke-linejoin:round}
+.hm-tip{position:absolute;z-index:3;max-width:240px;padding:9px 11px;background:var(--ink);color:#fff;border-radius:6px;font-size:13.5px;line-height:1.35;pointer-events:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.hm-tip b{display:block;font:700 19px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.02em;text-transform:uppercase;margin-bottom:3px}
+.hm-tip span{display:block}
+.hm-tip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;box-shadow:0 0 0 1.5px #fff}
+.hm-tip .hm-mi{color:#c9cdc6}
+.hm-back{position:absolute;top:10px;left:10px;z-index:2;font:700 15px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.05em;text-transform:uppercase;min-height:38px;padding:9px 12px;border:1.5px solid var(--ink);border-radius:8px;background:var(--ink);color:#fff!important}
+.hm-back:before{content:"\2190  "}
+.hm-legend{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:0;font-size:12px;color:var(--soft);background:rgba(251,251,248,.92);padding:5px 8px;border-radius:5px}
+.hm-legend i{width:18px;height:10px;display:block}
+.hm-legend span{margin:0 6px}
+.hm-hint{position:absolute;left:10px;top:8px;margin:0;font-size:12.5px;color:var(--soft);background:rgba(251,251,248,.9);padding:3px 7px;border-radius:5px;pointer-events:none}
+.hm [hidden]{display:none!important}
+.hm-side{border:1.5px solid var(--ink);border-radius:6px;background:var(--card);padding:14px 15px}
+.hm-eye{font:500 11.5px/1.4 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.hm-big{margin:0 0 10px;line-height:1.2}
+.hm-big b{display:block;font:800 64px/.9 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}
+.hm-big span{font-size:14.5px;color:var(--soft)}
+.hm-note{font-size:15.5px;line-height:1.45;margin:0 0 10px;padding:9px 11px;border-left:4px solid var(--red);background:#f6e3df}
+.hm-facts{list-style:none;margin:0 0 10px;padding:0;font-size:15px;line-height:1.45}
+.hm-facts li{margin:0 0 7px;padding-left:14px;position:relative}
+.hm-facts li:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--ink);border-radius:50%}
+.hm-h{font:700 17px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:12px 0 7px}
+.hm-h span{font:400 13.5px/1.2 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--soft)}
+.hm-bars{display:grid;gap:4px}
+.hm-r{display:grid;grid-template-columns:104px 1fr 38px;gap:8px;align-items:center;font-size:14px;line-height:1.2;padding:3px 0;border:0;background:transparent;text-align:left;width:100%}
+button.hm-r:hover span{text-decoration:underline;color:var(--red)}
+.hm-r span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hm-r i{display:block;height:13px;background:#e6e9e2;border-radius:2px;overflow:hidden}
+.hm-r b{display:block;height:100%;background:var(--ink);border-radius:2px;transition:width .3s}
+.hm-r em{font:600 13.5px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.hm-foot,.hm-none{font-size:13px;line-height:1.4;color:var(--soft);margin:8px 0 0}
+.hm-none{font-size:15px;color:var(--ink)}
+.hm-abroad{margin:14px 0 0;border:1.5px solid var(--ink);border-radius:6px;background:var(--card);padding:10px 14px 12px}
+.hm-abroad .hm-h{margin-top:2px}
+.hm-countries{display:flex;flex-wrap:wrap;gap:8px 18px}
+.hm-country{display:flex;align-items:center;gap:7px;font-size:13.5px}
+.hm-country>div{display:flex;gap:1px;flex-wrap:wrap;max-width:190px}
+.hm-country button{width:24px;height:24px;padding:0;border:6px solid var(--card);border-radius:50%;background:#b5bab4;background-clip:padding-box}
+.hm-country button.off{opacity:.4}
+.hm-country button:hover,.hm-country button:focus-visible{border-color:var(--ink);border-width:2px}
+.hm .hm-list{max-width:none;width:100%;margin:12px 0 0;border:1.5px solid var(--line);border-radius:6px;background:var(--card);padding:0 14px}
+.hm-list summary{cursor:pointer;font:700 17px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:13px 0}
+.hm-list ol{list-style:none;margin:0;padding:0 0 12px;columns:2 300px;column-gap:28px;font-size:14px;line-height:1.35;max-height:440px;overflow:auto}
+.hm-list li{break-inside:avoid;padding:3px 0;color:var(--soft)}
+.hm-list li b{color:var(--ink);font-weight:600}
+.hm-list li i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.hm :focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (max-width:860px){
+  .hm-main{grid-template-columns:1fr}
+  .hm-teams{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-inline:-20px;padding-inline:20px;scrollbar-width:thin}
+  .hm-chip{flex:none}
+  .hm-try{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:thin}
+  .hm-pre{flex:none;white-space:nowrap}
+  .hm-sel{flex:1;min-width:0}
+  .hm-q{flex-basis:100%}
+  .hm-big b{font-size:54px}
+  .hm-r{grid-template-columns:118px 1fr 40px}
+  .hm-hint{font-size:11.5px}
+}
+@media (prefers-reduced-motion:reduce){.hm *{transition:none!important}}
