@@ -1,0 +1,139 @@
+team,conference,power4,ap_rank,cfp_rank,playoff_seed,campus_state,players,us_state,outside_us,no_hometown,town_not_mapped,in_state,in_state_pct,states,top_states
+UTSA,American Conference,,,,,TX,117,115,2,0,0,86,73.5,17,TX:86 FL:5 AZ:3 CA:3
+Florida Atlantic,American Conference,,,,,FL,114,110,4,0,1,57,50.0,24,FL:57 GA:10 TX:6 AL:5
+Memphis,American Conference,,,,,TN,108,106,2,0,0,18,16.7,23,TN:18 GA:17 FL:17 AL:10
+North Texas,American Conference,,,,,TX,105,104,1,0,1,64,61.0,21,TX:64 GA:7 FL:7 PA:3
+East Carolina,American Conference,,,,,NC,121,120,1,0,1,44,36.4,21,NC:44 GA:18 SC:12 FL:12
+Tulsa,American Conference,,,,,OK,112,110,2,0,0,36,32.1,20,OK:36 TX:32 GA:11 FL:6
+South Florida,American Conference,,,,,FL,112,110,2,0,0,52,46.4,21,FL:52 GA:17 TX:5 MD:5
+Army,American Conference,,,,,NY,190,190,0,0,2,2,1.1,37,TX:32 GA:17 FL:14 CA:13
+Tulane,American Conference,,,,,LA,119,119,0,0,2,34,28.6,19,LA:34 FL:16 TX:15 GA:11
+UAB,American Conference,,,,,AL,106,104,2,0,1,37,34.9,21,AL:37 GA:15 FL:11 TX:7
+Navy,American Conference,,,,,MD,194,194,0,0,2,20,10.3,31,TX:27 GA:27 FL:23 MD:20
+Temple,American Conference,,,,,PA,119,111,8,0,3,28,23.5,21,PA:28 NJ:25 MD:11 FL:8
+Rice,American Conference,,,,,TX,102,102,0,0,2,58,56.9,24,TX:58 GA:7 CA:4 LA:4
+Charlotte,American Conference,,,,,NC,112,110,2,0,0,24,21.4,27,NC:24 GA:22 FL:11 MS:7
+Wake Forest,Atlantic Coast Conference,ACC,4,4,4,NC,118,113,5,0,0,14,11.9,29,NC:14 GA:10 FL:10 TX:8
+Miami,Atlantic Coast Conference,ACC,6,7,7,FL,120,118,2,0,0,55,45.8,26,FL:55 GA:12 CA:6 LA:5
+Louisville,Atlantic Coast Conference,ACC,,,,KY,107,106,1,0,0,30,28.0,22,KY:30 FL:17 GA:9 OH:7
+Clemson,Atlantic Coast Conference,ACC,,,,SC,121,121,0,0,0,26,21.5,22,SC:26 GA:19 FL:17 AL:13
+SMU,Atlantic Coast Conference,ACC,,,,TX,107,104,3,0,1,58,54.2,21,TX:58 CA:8 GA:7 FL:5
+Stanford,Atlantic Coast Conference,ACC,,,,CA,113,110,3,0,3,28,24.8,29,CA:28 TX:14 GA:7 PA:6
+Virginia,Atlantic Coast Conference,ACC,,,,VA,122,120,2,0,0,36,29.5,25,VA:36 GA:15 FL:11 NC:10
+Duke,Atlantic Coast Conference,ACC,,,,NC,102,100,2,0,4,14,13.7,27,NC:14 GA:12 CA:10 TX:7
+North Carolina,Atlantic Coast Conference,ACC,,,,NC,111,107,4,0,1,13,11.7,27,GA:13 NC:13 FL:13 NJ:7
+Pittsburgh,Atlantic Coast Conference,ACC,,,,PA,113,112,1,0,1,34,30.1,24,PA:34 FL:21 GA:11 OH:8
+Virginia Tech,Atlantic Coast Conference,ACC,,,,VA,120,120,0,0,1,44,36.7,24,VA:44 NC:13 MD:10 PA:7
+Florida State,Atlantic Coast Conference,ACC,,,,FL,108,104,4,0,0,50,46.3,18,FL:50 GA:21 SC:5 TX:5
+Boston College,Atlantic Coast Conference,ACC,,,,MA,123,117,6,0,3,16,13.0,27,MA:16 GA:12 NJ:11 FL:8
+Syracuse,Atlantic Coast Conference,ACC,,,,NY,113,106,6,1,3,19,16.8,20,NY:19 PA:14 FL:13 NJ:9
+NC State,Atlantic Coast Conference,ACC,,,,NC,128,127,0,1,0,49,38.3,18,NC:49 FL:19 GA:11 TX:9
+California,Atlantic Coast Conference,ACC,,,,CA,112,109,3,0,0,50,44.6,25,CA:50 TX:8 HI:8 AZ:6
+Georgia Tech,Atlantic Coast Conference,ACC,,,,GA,108,108,0,0,0,59,54.6,18,GA:59 FL:14 AL:6 SC:5
+Utah,Big 12 Conference,Big 12,2,2,2,UT,111,108,3,0,2,33,29.7,23,UT:33 CA:15 TX:15 AZ:7
+Texas Tech,Big 12 Conference,Big 12,9,10,10,TX,110,107,3,0,0,70,63.6,23,TX:70 GA:5 FL:3 CA:3
+BYU,Big 12 Conference,Big 12,10,8,8,UT,118,118,0,0,0,59,50.0,16,UT:59 CA:18 AZ:10 TX:7
+Arizona,Big 12 Conference,Big 12,14,16,,AZ,109,104,5,0,2,24,22.0,22,CA:30 AZ:24 TX:17 HI:4
+Houston,Big 12 Conference,Big 12,16,18,,TX,115,114,1,0,0,72,62.6,17,TX:72 LA:9 AL:8 GA:7
+Oklahoma State,Big 12 Conference,Big 12,,,,OK,116,115,1,0,0,28,24.1,23,TX:39 OK:28 CA:6 AZ:5
+Arizona State,Big 12 Conference,Big 12,,,,AZ,107,105,2,0,0,16,15.0,24,TX:26 CA:21 AZ:16 NV:6
+Baylor,Big 12 Conference,Big 12,,,,TX,112,111,1,0,0,65,58.0,17,TX:65 CA:9 MS:5 FL:5
+Iowa State,Big 12 Conference,Big 12,,,,IA,126,124,2,0,0,25,19.8,30,IA:25 IL:12 TX:11 MO:8
+UCF,Big 12 Conference,Big 12,,,,FL,109,101,8,0,0,53,48.6,26,FL:53 TX:6 GA:6 PA:3
+Cincinnati,Big 12 Conference,Big 12,,,,OH,112,110,2,0,0,34,30.4,23,OH:34 GA:13 IL:7 AL:7
+Colorado,Big 12 Conference,Big 12,,,,CO,106,103,3,0,0,9,8.5,26,TX:24 GA:17 CO:9 CA:8
+TCU,Big 12 Conference,Big 12,,,,TX,114,114,0,0,0,83,72.8,19,TX:83 CA:5 LA:5 FL:3
+West Virginia,Big 12 Conference,Big 12,,,,WV,124,120,4,0,1,12,9.7,32,FL:13 WV:12 TX:11 GA:9
+Kansas,Big 12 Conference,Big 12,,,,KS,116,115,1,0,0,32,27.6,29,KS:32 TX:11 FL:9 MI:7
+Kansas State,Big 12 Conference,Big 12,,,,KS,112,110,2,0,0,22,19.6,25,KS:22 MO:11 TX:10 FL:9
+Indiana,Big Ten Conference,Big Ten,8,9,9,IN,106,104,2,0,0,34,32.1,22,IN:34 OH:9 GA:8 IL:7
+Iowa,Big Ten Conference,Big Ten,11,11,11,IA,111,110,1,0,0,39,35.1,19,IA:39 IL:13 FL:10 MI:7
+UCLA,Big Ten Conference,Big Ten,15,15,,CA,120,118,2,0,1,61,50.8,28,CA:61 TX:6 FL:4 VA:4
+USC,Big Ten Conference,Big Ten,12,12,,CA,128,124,4,0,3,65,50.8,27,CA:65 TX:7 MI:5 CO:4
+Ohio State,Big Ten Conference,Big Ten,22,20,,OH,119,117,2,0,0,52,43.7,19,OH:52 FL:10 TX:8 CA:7
+Oregon,Big Ten Conference,Big Ten,20,17,,OR,113,112,1,0,2,23,20.4,27,OR:23 CA:22 TX:8 FL:7
+Wisconsin,Big Ten Conference,Big Ten,,25,,WI,113,108,5,0,2,29,25.7,27,WI:29 FL:9 IL:8 TX:7
+Washington,Big Ten Conference,Big Ten,19,22,,WA,104,103,1,0,0,24,23.1,21,CA:38 WA:24 OR:7 AZ:6
+Nebraska,Big Ten Conference,Big Ten,,,,NE,115,112,3,0,0,31,27.0,31,NE:31 FL:10 CA:9 TX:7
+Northwestern,Big Ten Conference,Big Ten,,,,IL,124,122,2,0,1,32,25.8,28,IL:32 OH:15 TX:10 MI:7
+Penn State,Big Ten Conference,Big Ten,,,,PA,112,111,1,0,0,28,25.0,29,PA:28 TX:9 IA:8 NJ:7
+Illinois,Big Ten Conference,Big Ten,,,,IL,117,116,1,0,1,39,33.3,25,IL:39 FL:20 OH:6 CA:6
+Minnesota,Big Ten Conference,Big Ten,,,,MN,113,111,2,0,0,22,19.5,30,MN:22 PA:8 FL:8 WI:7
+Michigan,Big Ten Conference,Big Ten,,,,MI,119,117,2,0,0,15,12.6,30,MI:15 IL:12 TX:10 CA:10
+Maryland,Big Ten Conference,Big Ten,,,,MD,110,107,3,0,3,45,40.9,19,MD:45 VA:13 PA:10 FL:7
+Michigan State,Big Ten Conference,Big Ten,,,,MI,110,109,1,0,0,34,30.9,27,MI:34 OH:9 IL:8 FL:8
+Purdue,Big Ten Conference,Big Ten,,,,IN,118,116,2,0,3,25,21.2,28,IN:25 GA:10 FL:9 IL:8
+Rutgers,Big Ten Conference,Big Ten,,,,NJ,134,128,6,0,2,40,29.9,21,NJ:40 FL:15 NC:9 PA:8
+Liberty,Conference USA,,,,,VA,107,106,1,0,1,18,16.8,23,VA:18 GA:18 FL:13 AL:7
+Jacksonville State,Conference USA,,,,,AL,131,129,2,0,2,56,42.7,17,AL:56 GA:29 FL:21 TX:5
+Middle Tennessee,Conference USA,,,,,TN,111,109,2,0,2,36,32.4,18,TN:36 FL:20 GA:11 CA:9
+Kennesaw State,Conference USA,,,,,GA,110,107,3,0,3,53,48.2,21,GA:53 FL:14 TN:8 AL:6
+Delaware,Conference USA,,,,,DE,106,106,0,0,1,8,7.5,19,NJ:26 FL:21 PA:15 VA:8
+Florida International,Conference USA,,,,,FL,106,105,1,0,2,75,70.8,16,FL:75 GA:7 MS:3 NC:2
+Western Kentucky,Conference USA,,,,,KY,110,108,2,0,0,6,5.5,25,FL:25 GA:21 TX:9 TN:7
+Missouri State,Conference USA,,,,,MO,103,102,1,0,1,21,20.4,27,MO:21 TX:15 FL:13 GA:7
+New Mexico State,Conference USA,,,,,NM,105,103,2,0,1,9,8.6,23,TX:25 CA:22 AZ:13 NM:9
+Sam Houston,Conference USA,,,,,TX,106,103,3,0,0,52,49.1,22,TX:52 FL:11 CA:6 GA:4
+Notre Dame,FBS Independents,Notre Dame,3,3,3,IN,112,107,5,0,0,11,9.8,28,IN:11 TX:10 IL:9 NC:8
+UConn,FBS Independents,,,,,CT,116,112,4,0,1,7,6.0,24,FL:15 OH:14 PA:7 NJ:7
+Toledo,Mid-American Conference,,,,,OH,106,105,1,0,1,35,33.0,25,OH:35 MI:16 FL:11 GA:11
+Buffalo,Mid-American Conference,,,,,NY,118,113,5,0,3,26,22.0,20,NY:26 PA:17 OH:12 VA:9
+Miami (OH),Mid-American Conference,,,,,OH,121,119,2,0,0,44,36.4,20,OH:44 MI:14 IL:14 IN:10
+Ohio,Mid-American Conference,,,,,OH,106,105,1,0,0,47,44.3,26,OH:47 CA:8 IL:6 FL:5
+Western Michigan,Mid-American Conference,,,,,MI,103,103,0,0,0,23,22.3,24,MI:23 IN:15 IL:11 OH:9
+Central Michigan,Mid-American Conference,,,,,MI,110,109,1,0,1,36,32.7,29,MI:36 FL:14 CA:8 IL:6
+Massachusetts,Mid-American Conference,,,,,MA,102,96,6,0,3,21,20.6,26,MA:21 FL:10 MD:9 NJ:8
+Eastern Michigan,Mid-American Conference,,,,,MI,113,111,2,0,0,28,24.8,24,MI:28 OH:14 FL:14 GA:10
+Bowling Green,Mid-American Conference,,,,,OH,106,105,1,0,0,36,34.0,22,OH:36 MI:15 FL:9 GA:7
+Kent State,Mid-American Conference,,,,,OH,111,110,1,0,1,59,53.2,21,OH:59 PA:10 IL:6 MI:5
+Ball State,Mid-American Conference,,,,,IN,115,113,2,0,0,39,33.9,19,IN:39 IL:14 OH:11 FL:9
+Akron,Mid-American Conference,,,,,OH,105,102,3,0,2,28,26.7,25,OH:28 FL:11 PA:10 CA:7
+Sacramento State,Mid-American Conference,,,,,CA,116,114,2,0,1,81,69.8,18,CA:81 FL:5 IL:4 MD:3
+New Mexico,Mountain West Conference,,25,,,NM,115,112,3,0,0,12,10.4,22,TX:21 CA:21 AZ:14 NM:12
+North Dakota State,Mountain West Conference,,,,,ND,129,128,1,0,1,19,14.7,22,MN:40 WI:21 ND:19 IL:8
+Air Force,Mountain West Conference,,,,,CO,131,129,0,2,6,10,7.6,32,TX:30 CA:11 CO:10 FL:9
+UNLV,Mountain West Conference,,,,,NV,109,108,1,0,1,16,14.7,19,CA:31 TX:17 NV:16 GA:9
+Wyoming,Mountain West Conference,,,,,WY,113,112,0,1,2,10,8.8,28,TX:20 CO:17 WY:10 CA:10
+Nevada,Mountain West Conference,,,,,NV,102,99,3,0,1,20,19.6,19,CA:37 NV:20 TX:12 WA:7
+San José State,Mountain West Conference,,,,,CA,102,101,1,0,1,78,76.5,11,CA:78 HI:5 UT:5 AZ:3
+Hawai'i,Mountain West Conference,,,,,HI,111,102,9,0,1,50,45.0,17,HI:50 CA:17 NV:8 TX:6
+Northern Illinois,Mountain West Conference,,,,,IL,112,111,1,0,0,32,28.6,26,IL:32 IN:12 MO:10 FL:9
+UTEP,Mountain West Conference,,,,,TX,110,107,3,0,1,72,65.5,20,TX:72 GA:5 CA:4 AZ:3
+Boise State,Pac-12 Conference,,21,,12,ID,114,105,9,0,0,12,10.5,21,CA:35 TX:13 ID:12 WA:10
+Texas State,Pac-12 Conference,,,,,TX,109,107,2,0,1,73,67.0,18,TX:73 MS:5 LA:4 GA:3
+Oregon State,Pac-12 Conference,,,,,OR,108,106,2,0,2,16,14.8,26,CA:31 OR:16 TX:11 WA:10
+Fresno State,Pac-12 Conference,,,,,CA,118,116,2,0,2,80,67.8,22,CA:80 NE:7 IL:4 HI:3
+San Diego State,Pac-12 Conference,,,,,CA,110,108,2,0,0,71,64.5,19,CA:71 TX:9 WA:3 AZ:3
+Utah State,Pac-12 Conference,,,,,UT,147,143,4,0,2,53,36.1,26,UT:53 CA:14 TX:10 AZ:8
+Washington State,Pac-12 Conference,,,,,WA,105,102,3,0,0,21,20.0,28,CA:32 WA:21 TX:8 OR:4
+Colorado State,Pac-12 Conference,,,,,CO,114,110,4,0,1,16,14.0,26,CA:20 CO:16 TX:13 FL:10
+Georgia,Southeastern Conference,SEC,1,1,1,GA,128,126,2,0,0,77,60.2,23,GA:77 FL:7 NC:7 CA:5
+Tennessee,Southeastern Conference,SEC,7,6,6,TN,112,104,8,0,0,33,29.5,21,TN:33 GA:24 AL:7 NC:6
+Texas,Southeastern Conference,SEC,5,5,5,TX,111,109,2,0,0,63,56.8,15,TX:63 FL:10 CA:8 GA:7
+Alabama,Southeastern Conference,SEC,13,13,,AL,127,125,2,0,3,49,38.6,23,AL:49 GA:16 CA:14 MS:7
+Oklahoma,Southeastern Conference,SEC,17,14,,OK,114,112,2,0,0,22,19.3,27,TX:34 OK:22 FL:8 CA:5
+Auburn,Southeastern Conference,SEC,23,23,,AL,113,110,3,0,1,39,34.5,22,AL:39 GA:15 FL:14 TX:8
+Florida,Southeastern Conference,SEC,18,19,,FL,117,112,5,0,0,62,53.0,18,FL:62 GA:14 AL:8 TX:7
+Kentucky,Southeastern Conference,SEC,,24,,KY,111,106,5,0,0,13,11.7,25,OH:16 GA:15 KY:13 TX:11
+Ole Miss,Southeastern Conference,SEC,24,21,,MS,121,117,4,0,3,32,26.4,23,MS:32 GA:13 FL:13 TX:10
+LSU,Southeastern Conference,SEC,,,,LA,113,112,1,0,2,42,37.2,24,LA:42 FL:12 GA:10 TX:8
+Missouri,Southeastern Conference,SEC,,,,MO,113,113,0,0,0,31,27.4,25,MO:31 FL:16 GA:8 TX:7
+South Carolina,Southeastern Conference,SEC,,,,SC,112,110,2,0,2,40,35.7,21,SC:40 GA:18 NC:8 VA:6
+Mississippi State,Southeastern Conference,SEC,,,,MS,116,115,1,0,1,39,33.6,17,MS:39 TX:14 GA:13 AL:12
+Arkansas,Southeastern Conference,SEC,,,,AR,122,120,2,0,0,28,23.0,22,AR:28 TX:22 GA:13 MS:8
+Texas A&M,Southeastern Conference,SEC,,,,TX,125,125,0,0,1,64,51.2,24,TX:64 CA:11 GA:7 FL:7
+Vanderbilt,Southeastern Conference,SEC,,,,TN,117,113,3,1,2,20,17.1,29,TN:20 TX:16 GA:10 FL:9
+James Madison,Sun Belt Conference,,,,,VA,109,104,5,0,0,19,17.4,26,VA:19 FL:14 PA:10 NC:10
+Georgia Southern,Sun Belt Conference,,,,,GA,122,120,2,0,1,67,54.9,17,GA:67 FL:19 AL:6 TX:6
+App State,Sun Belt Conference,,,,,NC,111,110,1,0,1,28,25.2,19,NC:28 FL:19 GA:18 SC:12
+Marshall,Sun Belt Conference,,,,,WV,106,101,5,0,0,23,21.7,20,WV:23 FL:16 OH:12 GA:9
+Georgia State,Sun Belt Conference,,,,,GA,116,116,0,0,1,68,58.6,17,GA:68 FL:13 AL:7 CA:4
+Coastal Carolina,Sun Belt Conference,,,,,SC,104,99,5,0,0,20,19.2,24,SC:20 TX:11 GA:9 FL:9
+Old Dominion,Sun Belt Conference,,,,,VA,110,109,1,0,0,29,26.4,22,VA:29 NC:14 FL:9 MS:8
+Louisiana,Sun Belt Conference,,,,,LA,106,105,1,0,0,65,61.3,12,LA:65 TX:17 MS:8 AL:7
+Louisiana Tech,Sun Belt Conference,,,,,LA,110,109,1,0,0,41,37.3,14,LA:41 TX:32 CA:8 FL:7
+South Alabama,Sun Belt Conference,,,,,AL,118,116,2,0,2,46,39.0,18,AL:46 MS:15 GA:15 FL:10
+Arkansas State,Sun Belt Conference,,,,,AR,114,111,3,0,2,6,5.3,23,FL:17 TX:17 MS:12 GA:12
+Southern Miss,Sun Belt Conference,,,,,MS,112,109,3,0,0,29,25.9,25,MS:29 FL:12 LA:12 AL:9
+Troy,Sun Belt Conference,,,,,AL,104,102,2,0,0,36,34.6,20,AL:36 GA:14 MS:14 FL:9
+UL Monroe,Sun Belt Conference,,,,,LA,106,103,1,2,1,18,17.0,26,MS:19 LA:18 TX:15 AL:10
