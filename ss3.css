@@ -125,6 +125,11 @@
 /* fix: the story header must not grow wider than a phone screen (in v3.0.0 this is patched per page with a small style block) */
 .ss2 .head{grid-template-columns:minmax(0,1fr)}
 
+/* one graph paper everywhere: a single grid on the page itself, so header, home and story pages all sit on the same sheet with no seams */
+html body{background-color:#f3f4ef;background-image:linear-gradient(#dde1da 1px,transparent 1px),linear-gradient(90deg,#dde1da 1px,transparent 1px);background-size:28px 28px;background-position:0 0}
+body .ss2{background-color:transparent!important;background-image:none!important}
+body header.top{background-color:#f3f4ef!important;background-image:linear-gradient(#dde1da 1px,transparent 1px),linear-gradient(90deg,#dde1da 1px,transparent 1px)!important;background-size:28px 28px!important;background-position:0 0!important}
+
 /* league marks and format badges (marks.py) */
 .ss2{--l-nfl:#a9c8ec;--l-nba:#f8c99a;--l-cfb:#aad7b4;--l-biz:#cdc2ee}
 .ss2 .marks{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 0 14px}
