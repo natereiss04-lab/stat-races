@@ -2,7 +2,8 @@
 """Daily build of the Stat Races data (points, rebounds, assists, steals per game).
 
 Source: ESPN's public scoreboard and box-score feeds. Rules (same as the episode's data):
-- Only final regular-season games (NBA Cup group, quarterfinal and semifinal games count; the Cup Championship does not).
+- Only final regular-season games (NBA Cup group, quarterfinal and semifinal games count; the Cup Championship does not,
+  and is listed in "excluded" so the board can say why a game night left the races unchanged).
 - A game is credited when the box score lists the player as having played.
 - League leaders must have played 70% of their current team's games, rounded up (NBA.com statistical minimums).
 - Ranked by the unrounded per-game average, highest first.
@@ -60,13 +61,18 @@ def load_day(day, refresh):
         if d.get("final"):
             return d
     sb = get(SB.format(d=day.strftime("%Y%m%d")))
-    rows, teams, final = [], [], True
+    rows, teams, final, skipped = [], [], True, []
     for e in sb.get("events", []):
         c = e["competitions"][0]
         if (e.get("season") or {}).get("type") != 2:
             continue
         notes = " ".join(n.get("headline") or "" for n in c.get("notes", []))
         if "NBA Cup" in notes and "Championship" in notes:
+            # played, but by NBA rule it never counts toward regular-season stats; keep a note for the board
+            if (e.get("status") or {}).get("type", {}).get("completed"):
+                cs = sorted(c["competitors"], key=lambda t: -int(t.get("score") or 0))
+                skipped.append({"date": day.isoformat(), "label": "NBA Cup Championship",
+                                "score": ", ".join("%s %s" % (t["team"].get("shortDisplayName") or t["team"]["abbreviation"], t.get("score")) for t in cs)})
             continue
         st = e["status"]["type"]
         if st["name"] in NOT_PLAYED:
@@ -91,6 +97,8 @@ def load_day(day, refresh):
                 rows.append([ath["id"], ath["displayName"], code, (ath.get("position") or {}).get("abbreviation", ""),
                              num("points"), num("rebounds"), num("assists"), num("steals")])
     d = {"date": day.isoformat(), "final": final, "teams": teams, "rows": rows}
+    if skipped:
+        d["skipped"] = skipped
     os.makedirs(CACHE, exist_ok=True)
     json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     return d
@@ -102,12 +110,13 @@ def main():
     a = ap.parse_args()
     end = today_et() - dt.timedelta(days=1)
     tg, gp, tot, info = defaultdict(int), defaultdict(int), defaultdict(lambda: [0, 0, 0, 0]), {}
-    nights, snaps, not_final = [], [], []
+    nights, snaps, not_final, excluded = [], [], [], []
     day = START
     while day <= end:
         d = load_day(day, (end - day).days < a.refresh_days)
         if not d["final"]:
             not_final.append(day.isoformat())
+        excluded += d.get("skipped", [])
         if d["rows"]:
             for t in d["teams"]:
                 tg[t] += 1
@@ -140,7 +149,7 @@ def main():
         return r
 
     out = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "through": nights[-1],
-           "opening": nights[0], "nights": nights, "knots": knots, "notFinal": not_final,
+           "opening": nights[0], "nights": nights, "knots": knots, "notFinal": not_final, "excluded": excluded,
            "games": sum(tg.values()) // 2, "top": TOP, "players": {}, "stats": {}}
     need = set()
     for si, key in enumerate(STATS):

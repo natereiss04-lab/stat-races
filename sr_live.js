@@ -244,7 +244,7 @@
     opts.appendChild(sel); opts.appendChild(ps); opts.appendChild(q);
     if (filtered()) { var clr = el("button", "srl-chip", "Clear filters"); clr.type = "button"; clr.onclick = function () { S.team = S.pos = S.q = ""; S.pick = null; refresh(false); }; opts.appendChild(clr); }
     lead(); table();
-    root.querySelector(".srl-foot").innerHTML = "Games through <b>" + nice(D.through, 1) + "</b> (" + D.games + " games). Rebuilt every morning from ESPN box scores. A player must appear in 70% of his team's games to rank, the NBA's own rule for its leaders.";
+    root.querySelector(".srl-foot").innerHTML = "Games through <b>" + nice(D.through, 1) + "</b> (" + D.games + " games). Rebuilt every morning from ESPN box scores. A player must appear in 70% of his team's games to rank, the NBA's own rule for its leaders." + (D.excluded || []).filter(function (x) { return x.date > D.through; }).map(function (x) { return " The " + x.label + " on " + nice(x.date, 1) + " (" + x.score + ") doesn't count toward season stats, so it leaves the races unchanged."; }).join("");
     cv.setAttribute("aria-label", st.label + " per game race, top " + S.top + ". The table below has every number.");
     if (!cv.width || remodel) size();
     if (remodel && !quiet) play(); else { if (remodel) S.t = 1; sync(); draw(); }
